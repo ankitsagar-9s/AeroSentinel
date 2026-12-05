@@ -1,0 +1,38 @@
+[
+    {
+        "ts": "2026-12-03T10:00:00",
+        "zone": "main entrance",
+        "lat": 18.5208,
+        "lon": 73.8570,
+        "altitude_m": 20,
+        "battery_pct": 95,
+        "description": "A white delivery van enters the facility through the main entrance."
+    },
+    {
+        "ts": "2026-12-03T10:00:10",
+        "zone": "vehicle parking",
+        "lat": 18.5209,
+        "lon": 73.8571,
+        "altitude_m": 20,
+        "battery_pct": 94,
+        "description": "The delivery van parks in the designated vehicle parking area."
+    },
+    {
+        "ts": "2026-12-03T10:00:20",
+        "zone": "administrative building",
+        "lat": 18.5210,
+        "lon": 73.8572,
+        "altitude_m": 20,
+        "battery_pct": 93,
+        "description": "Two employees walk from the parking area toward the administrative building."
+    },
+    {
+        "ts": "2026-12-03T10:00:30",
+        "zone": "perimeter road",
+        "lat": 18.5212,
+        "lon": 73.8574,
+        "altitude_m": 20,
+        "battery_pct": 92,
+        "description": "A security guard patrols the perimeter road while the rest of the facility remains undisturbed."
+    }
+]

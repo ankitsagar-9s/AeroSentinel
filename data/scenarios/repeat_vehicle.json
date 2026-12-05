@@ -1,0 +1,93 @@
+
+[
+  {
+    "ts": "2026-12-03T09:00:00",
+    "zone": "main entrance",
+    "lat": 18.5208,
+    "lon": 73.8570,
+    "altitude_m": 20,
+    "battery_pct": 90,
+    "description": "A blue Ford F150 pickup truck enters the property through the main entrance."
+  },
+  {
+    "ts": "2026-12-03T09:02:00",
+    "zone": "vehicle parking",
+    "lat": 18.5209,
+    "lon": 73.8571,
+    "altitude_m": 20,
+    "battery_pct": 89,
+    "description": "The blue Ford F150 moves into the designated parking area near the administrative building."
+  },
+  {
+    "ts": "2026-12-03T09:05:00",
+    "zone": "vehicle parking",
+    "lat": 18.5209,
+    "lon": 73.8571,
+    "altitude_m": 20,
+    "battery_pct": 89,
+    "description": "The blue Ford F150 remains parked while a person exits the vehicle."
+  },
+  {
+    "ts": "2026-12-03T09:10:00",
+    "zone": "main entrance",
+    "lat": 18.5208,
+    "lon": 73.8570,
+    "altitude_m": 20,
+    "battery_pct": 88,
+    "description": "The blue Ford F150 exits the property through the main entrance."
+  },
+  {
+    "ts": "2026-12-03T09:30:00",
+    "zone": "main entrance",
+    "lat": 18.5208,
+    "lon": 73.8570,
+    "altitude_m": 20,
+    "battery_pct": 87,
+    "description": "A white maintenance van enters the property through the main entrance."
+  },
+  {
+    "ts": "2026-12-03T09:35:00",
+    "zone": "vehicle parking",
+    "lat": 18.5209,
+    "lon": 73.8571,
+    "altitude_m": 20,
+    "battery_pct": 86,
+    "description": "The white maintenance van parks in the designated vehicle parking area."
+  },
+  {
+    "ts": "2026-12-03T09:45:00",
+    "zone": "main entrance",
+    "lat": 18.5208,
+    "lon": 73.8570,
+    "altitude_m": 20,
+    "battery_pct": 85,
+    "description": "The white maintenance van leaves the property through the main entrance."
+  },
+  {
+    "ts": "2026-12-03T11:00:00",
+    "zone": "main entrance",
+    "lat": 18.5208,
+    "lon": 73.8570,
+    "altitude_m": 20,
+    "battery_pct": 84,
+    "description": "A blue Ford F150 pickup truck enters the property again through the main entrance. Its appearance matches the vehicle recorded earlier."
+  },
+  {
+    "ts": "2026-12-03T11:03:00",
+    "zone": "vehicle parking",
+    "lat": 18.5209,
+    "lon": 73.8571,
+    "altitude_m": 20,
+    "battery_pct": 83,
+    "description": "The blue Ford F150 moves toward the same parking area used during its previous visit."
+  },
+  {
+    "ts": "2026-12-03T11:05:00",
+    "zone": "vehicle parking",
+    "lat": 18.5209,
+    "lon": 73.8571,
+    "altitude_m": 20,
+    "battery_pct": 82,
+    "description": "The blue Ford F150 parks in the vehicle parking area. Repeat vehicle detected with two recorded property entries and one previous exit. Repeat visitor notification generated."
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "ts": "2026-12-03T10:15:00",
+    "zone": "driveway",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "altitude_m": 18,
+    "battery_pct": 92,
+    "description": "A white van parked in the driveway"
+  },
+  {
+    "ts": "2026-12-03T12:00:00",
+    "zone": "garage",
+    "lat": 18.5206,
+    "lon": 73.8569,
+    "altitude_m": 15,
+    "battery_pct": 88,
+    "description": "Blue Ford F150 spotted at garage"
+  },
+  {
+    "ts": "2026-12-03T14:00:00",
+    "zone": "main gate",
+    "lat": 18.5201,
+    "lon": 73.8564,
+    "altitude_m": 16,
+    "battery_pct": 85,
+    "description": "A person in a blue shirt walking at the main gate"
+  }
+]

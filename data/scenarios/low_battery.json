@@ -1,0 +1,38 @@
+[
+  {
+    "ts": "2026-12-03T15:00:00",
+    "zone": "courtyard",
+    "lat": 18.5205,
+    "lon": 73.8568,
+    "altitude_m": 15,
+    "battery_pct": 24,
+    "description": "Empty courtyard during patrol"
+  },
+  {
+    "ts": "2026-12-03T15:02:00",
+    "zone": "courtyard",
+    "lat": 18.5205,
+    "lon": 73.8568,
+    "altitude_m": 15,
+    "battery_pct": 18,
+    "description": "Drone returning to dock"
+  },
+  {
+    "ts": "2026-12-03T16:00:00",
+    "zone": "dock",
+    "lat": 18.5204,
+    "lon": 73.8567,
+    "altitude_m": 2,
+    "battery_pct": 85,
+    "description": "Drone recharged at dock"
+  },
+  {
+    "ts": "2026-12-03T17:30:00",
+    "zone": "south fence",
+    "lat": 18.52,
+    "lon": 73.8565,
+    "altitude_m": 16,
+    "battery_pct": 22,
+    "description": "Clear perimeter along south fence"
+  }
+]

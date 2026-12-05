@@ -1,0 +1,664 @@
+{
+  "68f110c600cabe538d2f63907824cbd87b3a262982941cca70de827b9e86542f": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "white",
+        "model": "unknown",
+        "action": "entering"
+      }
+    ]
+  },
+  "672b55823efd212b9847fd291d8c0625e5a994d924df273e5065eebd9ee45007": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "delivery van",
+        "action": "parked"
+      }
+    ]
+  },
+  "e2dbcc7648bc9f4e1aec875d3bf963895915a883344d20149a8d4d7a25245d17": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      },
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      }
+    ]
+  },
+  "5bd93363a797316fefbc8ec8da75cb2d5492c89bb0adc91667bed7758f764ac2": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      }
+    ]
+  },
+  "3303d456a8070dcf7030560fa6d18c95d29603e82baf88697033106a9606f9d3": {
+    "alerts": []
+  },
+  "7a568586eb56721e66d13dd854723e3253b12794f1f611eea7e4bae96a5e108b": "A white delivery van entered and parked, two employees walked toward the administrative building, and a security guard patrolled the perimeter road.",
+  "2ea45ba9981980e20b8851f065ba248250a5764ceadfe267b5184d9f6762ad5b": {
+    "detections": []
+  },
+  "1c2f63b9031a772c250ac1da508afd961ad36360c24f76c8afb3fa4534c7d831": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "b2bd47c725d6c062685662706e647c6fbd0091874204aa4acf2e89b795590a8d": {
+    "detections": []
+  },
+  "5ae5783c633fe4764e98f803f362af22e4a866a418d4e8de308abcd1b8d9420f": {
+    "detections": []
+  },
+  "54ebd51159c888b1d60a8b15b131b908df0040523d1013b5b4d1e040fd19fb92": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "other"
+      }
+    ]
+  },
+  "9e24b2de205710131ee1417ba5b520b8cd38734616cffe6ecf7a1ab40fcdab80": {
+    "detections": []
+  },
+  "12c8c9f33861c977d7864d258134c96871438217c57e2391cd37645b823527dd": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      }
+    ]
+  },
+  "c9698c7e47f1a8642380d05cd46efa1f334a2db37e7d6960880cc4992acbc1b3": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "302fa8f3b52c12f2aeaae6c1e015fdf3323ac4c734f52085a3b2333c4d1a602a": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "other"
+      }
+    ]
+  },
+  "c7e52988e1dec7449f00d68a57ae93276fc5f1452032d98b80c6fb088af3eca4": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "d8e9c333cf2865a6e38aabaf0ede02fd3f97d19827d85ddb6cef2ecf61d90eb8": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      }
+    ]
+  },
+  "377f4160fd8ab9f55e02b9ead1b5da718d3c849f2720f09e5dcb3328adf44726": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "walking"
+      }
+    ]
+  },
+  "5c8cb1c4a88c03196688d49fca682273728790c7ebd5e7af9a4f9ba06e8f5693": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "other"
+      }
+    ]
+  },
+  "865f46bf411fed44adf8e2d5aa5221e7f51d927c591ff6cbe13a5d4847f86061": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "other"
+      }
+    ]
+  },
+  "2536dd251ab3d4a5ade16a56acb7abe0c6666ef7f4de2c6d15977d8016d4739b": {
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "2e4417c2e6c893e613b4c6caaa56e2ac7506536bc781fda53737ee79fed556d8": {
+    "alerts": [
+      {
+        "rule": "Suspicious Perimeter Loitering",
+        "severity": "High",
+        "ts": "2026-12-03T23:30:30",
+        "message": "An unidentified individual loiters near the restricted gate and perimeter fence during nighttime hours, repeatedly approaching a high\u2011security access point.",
+        "recommendation": "Dispatch security personnel to investigate and monitor the individual, verify identity, and enforce perimeter security protocols.",
+        "evidence_frame_ids": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "0517da4beee4571d9451a7a0adf829640c9c0c30095f0d2ddce75c4246cc3d8d": "During a nighttime drone sweep, an unidentified individual was observed repeatedly loitering and approaching the restricted gate and perimeter fence without entering the facility, prompting a high\u2011severity alert and recommendation for security patrol.",
+  "fdb60b0b03d6f7bd90a4f56575f07794006fdc5a7e8bc0a9fd232070ed563a64": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "entering"
+      }
+    ]
+  },
+  "181da306e3d4973149b9b4c902828308c2d193e48e33954bca6cb0634cbd9285": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "entering"
+      }
+    ]
+  },
+  "fdf364af579e84c345d41b35b442ecc102b1e1209a1e0d1eacbd0b537df6f407": "Verify the blue Ford\u202fF150\u2019s license plate against authorized vehicle list and, if unregistered, alert security to inspect and possibly block entry.",
+  "bf3b7d43ddde8134c42988688230b9026a94ffa332aa37e067fa02e140ef65b2": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "parked"
+      },
+      {
+        "type": "person",
+        "subtype": "unknown",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "other"
+      }
+    ]
+  },
+  "e4168817cc5ade277998c14308b872dfb71448bdf3d726b03a485dd1a3666ba3": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "leaving"
+      }
+    ]
+  },
+  "63895b40c3b555a4d65405f28e22d6144d2978bbda519159c4142396bfe1a561": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "maintenance van",
+        "color": "white",
+        "model": "unknown",
+        "action": "entering"
+      }
+    ]
+  },
+  "3c45f83aa3395abefbc07989c83f58f29290b8389067b52c906053ec27e09b18": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "white",
+        "model": "maintenance van",
+        "action": "parked"
+      }
+    ]
+  },
+  "a689fbf668eb39f92fb592f7f4982ab9a8eff057eac46ac1ec34c32dc7cc7643": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "leaving"
+      }
+    ]
+  },
+  "c1ede34dbf5343411cca77683ba0edba6eb6b95353e652da20ebf101a974f3ae": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "truck",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "entering"
+      }
+    ]
+  },
+  "2636555fb48f359eabdad035f6a93e6fb9f46c5289b6a846a77f50d18b42569f": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "entering"
+      }
+    ]
+  },
+  "038c64cd76183d8aa022e45272619b30407b49b7915a244f55400691e0228f6b": "Verify the blue Ford\u202fF150\u2019s license plate against authorized vehicle list and, if unregistered, alert security to inspect and possibly block entry.",
+  "63734a4c2a66cbc10887fe8d7132ba43ef88675dfa1fcc87cbfa0c7e387533a1": {
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "unknown",
+        "color": "blue",
+        "model": "Ford F150",
+        "action": "parked"
+      }
+    ]
+  },
+  "e497f7cc166081b3e4eb7e8f08856dea5d8e446b20c1a5cb77027a4da04d09cd": {
+    "alerts": []
+  },
+  "98ed100ae885f62a083a751f409d9a7a1b7384a483c3d493f352c5b491fcd68b": "The drone recorded a blue Ford F150 entering, parking, exiting, then returning later to the same spot, alongside a single white maintenance van visit, generating repeat\u2011vehicle alerts for the F150.",
+  "vision_v2:gemini-3.5-flash-lite:4f9f7a0c846cbfb3191f9a6dae4db8820e5e8f6c3a94974a6ff0a9fa7b52a352": {
+    "description": "An aerial shot of a rural house with a large garden and multiple parked cars along a gravel driveway.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "dark",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:6dd6174a8c52632677a2525ce3cfcf0743f2c9bff883c13692c81d50e139d7fa": {
+    "description": "An aerial drone view showing a white house with a garden plot in the foreground, accompanied by several parked vehicles on the right.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:ddb9126c045b3e1aa363968f04a14858b948549b4b4dc87b2dfb89ecedc7ad2a": {
+    "description": "An aerial drone view showing a house with a garden, three parked cars, and two people standing near the house.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:fddb7ad2a235ad5d89e37d79a19ecc640996918be0277a5b67ecdb7fc1d33618": {
+    "description": "An aerial shot of a rural house with a garden in front and three cars parked on the side driveway.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:c251169a73d414d8b87f011d45c799b8e07b8eb48801ef7b3cba8a990bb1d6db": {
+    "description": "An aerial shot of a rural property featuring a white house, a garden with crop rows, and three parked vehicles.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:72eb0013bca8588bfcabfaf42497f79bfc613994751d240a020a2bc78a675bf9": {
+    "description": "An aerial shot of a house with a white roof surrounded by fields, a garden, and parked vehicles.",
+    "zone": "driveway",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "van",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:6088f5889661bcc4e88cf289dee63ba426f245e37285bb69b02a0026d28e8be3": {
+    "description": "An aerial drone view showing a rural property with a white building, parked vehicles, a garden plot, and surrounding dry fields.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "dark",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "person",
+        "subtype": "person",
+        "color": "unknown",
+        "model": "unknown",
+        "action": "standing"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:bec0d2cbe4b523653389ae1efb81c231891ed4063fa3bb4434f8a0ff510bf4af": {
+    "description": "An overhead aerial view of a rural property with a white-roofed building, a garden plot, parked vehicles, and surrounding dry fields.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "grey",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:bf2d1ede1aaac835c7462bab82ac9edb6b52a3c072d310ae08a0c1aace5bfbbb": {
+    "description": "An aerial security camera view capturing a rural farm area with tilled fields, a building, and parked vehicles near a road.",
+    "zone": "perimeter",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "vision_v2:gemini-3.5-flash-lite:7d4f0aab64b5ca5026c86a08bbe077f125cc0d90eb9bcb4275d9db6df05b1727": {
+    "description": "An overhead view of a rural area featuring agricultural fields, a building with a white roof, and three parked vehicles.",
+    "zone": "courtyard",
+    "detections": [
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      },
+      {
+        "type": "vehicle",
+        "subtype": "car",
+        "color": "white",
+        "model": "unknown",
+        "action": "parked"
+      }
+    ]
+  },
+  "a659a66956b8d4493f1d628b0909d5c6bd9bccd1ddef0f9db548d22f028cd952": "The drone surveyed a rural property with a white\u2011roofed house, garden plot, three parked vehicles and surrounding dry fields over a 20\u2011second aerial pass.",
+  "a1154afe97e3abcfd8a75e30b309fcb1876f9db23509b2a1fafde064bd580a8c": "**Objects seen in the video (per\u2011frame observations)**  \n\n| Frame # | Objects reported in that frame |\n|---------|--------------------------------|\n| **#1** | white car (parked), white\u202fvan (parked), grey car (parked), dark person (standing) |\n| **#2** | white car (parked), white\u202fvan (parked), grey car (parked), 2\u202fpersons (standing) |\n| **#3** | white car (parked), white\u202fvan (parked), grey car (parked), 2\u202fpersons (standing) |\n| **#4** | 2\u202fpersons (standing), 2\u202fwhite cars (parked), grey car (parked) |\n| **#5** | white car (parked), white\u202fvan (parked), grey car (parked) |\n| **#6** | white car (parked), white\u202fvan (parked), grey car (parked) |\n| **#7** | 2\u202fwhite cars (parked), dark car (parked), person (standing) |\n| **#8** | 2\u202fwhite cars (parked), grey car (parked) |\n| **#9** | 3\u202fwhite cars (parked) |\n| **#10**| 3\u202fwhite cars (parked) |\n\n**Heuristic tracked count (session\u2011level summary)**  \n\n- **Vehicles:** 4 distinct vehicle tracks were identified across the whole session.  \n- **People:** 1 distinct person track was identified across the whole session.  \n\nThese tracked counts consolidate the repeated detections across frames (e.g., the same white car appearing in many frames is counted once). No alerts were raised."
+}

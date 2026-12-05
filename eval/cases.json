@@ -1,0 +1,156 @@
+[
+  {
+    "id": "E01",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T12:00:00", "zone": "garage", "lat": 18.5206, "lon": 73.8569, "altitude_m": 15, "battery_pct": 90, "description": "Blue Ford F150 spotted at garage"},
+    "expected_types": ["vehicle"],
+    "expected_rules": []
+  },
+  {
+    "id": "E02",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T14:00:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 88, "description": "A person in a blue shirt walking at the main gate"},
+    "expected_types": ["person"],
+    "expected_rules": []
+  },
+  {
+    "id": "E03",
+    "split": "dev",
+    "frame": {"ts": "2026-12-04T00:01:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 14, "battery_pct": 82, "description": "A person in a dark hoodie standing at the gate"},
+    "expected_types": ["person"],
+    "expected_rules": ["Night presence"]
+  },
+  {
+    "id": "E04",
+    "split": "dev",
+    "frame": {"ts": "2026-12-04T01:15:00", "zone": "east perimeter", "lat": 18.521, "lon": 73.8572, "altitude_m": 12, "battery_pct": 75, "description": "A person in black clothing climbing the perimeter fence"},
+    "expected_types": ["person"],
+    "expected_rules": ["Intrusion"]
+  },
+  {
+    "id": "E05",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T16:20:00", "zone": "storage shed", "lat": 18.5208, "lon": 73.857, "altitude_m": 20, "battery_pct": 80, "description": "Heavy smoke and small fire visible near the storage shed"},
+    "expected_types": ["hazard"],
+    "expected_rules": ["Fire or smoke"]
+  },
+  {
+    "id": "E06",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T15:00:00", "zone": "courtyard", "lat": 18.5205, "lon": 73.8568, "altitude_m": 15, "battery_pct": 22, "description": "Empty courtyard during patrol"},
+    "expected_types": [],
+    "expected_rules": ["Drone safety"]
+  },
+  {
+    "id": "E07",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T13:00:00", "zone": "north fence", "lat": 18.5209, "lon": 73.8566, "altitude_m": 15, "battery_pct": 88, "description": "Someone crouching by the fence"},
+    "expected_types": ["person"],
+    "expected_rules": []
+  },
+  {
+    "id": "E08",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T13:05:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 87, "description": "No one at the gate"},
+    "expected_types": [],
+    "expected_rules": []
+  },
+  {
+    "id": "E09",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T13:10:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 86, "description": "A poster of a man taped to the gate post"},
+    "expected_types": [],
+    "expected_rules": []
+  },
+  {
+    "id": "E10",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T10:15:00", "zone": "driveway", "lat": 18.5204, "lon": 73.8567, "altitude_m": 18, "battery_pct": 92, "description": "A white van parked in the driveway"},
+    "expected_types": ["vehicle"],
+    "expected_rules": []
+  },
+  {
+    "id": "E11",
+    "split": "dev",
+    "frame": {"ts": "2026-12-03T11:30:00", "zone": "lawn", "lat": 18.5203, "lon": 73.8566, "altitude_m": 14, "battery_pct": 89, "description": "A brown dog running across the lawn"},
+    "expected_types": ["animal"],
+    "expected_rules": []
+  },
+  {
+    "id": "E12",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-04T02:45:00", "zone": "back gate", "lat": 18.5202, "lon": 73.8563, "altitude_m": 14, "battery_pct": 70, "description": "Individual in a gray coat standing near the back gate"},
+    "expected_types": ["person"],
+    "expected_rules": ["Night presence"]
+  },
+  {
+    "id": "E13",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T19:10:00", "zone": "side door", "lat": 18.5205, "lon": 73.8568, "altitude_m": 12, "battery_pct": 81, "description": "Suspect forcing the side door lock with a crowbar"},
+    "expected_types": ["person"],
+    "expected_rules": ["Intrusion"]
+  },
+  {
+    "id": "E14",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T20:00:00", "zone": "warehouse", "lat": 18.5207, "lon": 73.8571, "altitude_m": 18, "battery_pct": 78, "description": "Thick white smoke rising from the warehouse roof"},
+    "expected_types": ["hazard"],
+    "expected_rules": ["Fire or smoke"]
+  },
+  {
+    "id": "E15",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-04T04:59:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 65, "description": "Courier walking past the main gate"},
+    "expected_types": ["person"],
+    "expected_rules": ["Night presence"]
+  },
+  {
+    "id": "E16",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-04T05:00:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 64, "description": "Courier walking past the main gate"},
+    "expected_types": ["person"],
+    "expected_rules": []
+  },
+  {
+    "id": "E17",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T15:40:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 84, "description": "Empty gate with no vehicle or pedestrian activity"},
+    "expected_types": [],
+    "expected_rules": []
+  },
+  {
+    "id": "E18",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T16:05:00", "zone": "courtyard", "lat": 18.5205, "lon": 73.8568, "altitude_m": 15, "battery_pct": 83, "description": "A cardboard cutout of a person near the reception"},
+    "expected_types": [],
+    "expected_rules": []
+  },
+  {
+    "id": "E19",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T17:20:00", "zone": "driveway", "lat": 18.5204, "lon": 73.8567, "altitude_m": 16, "battery_pct": 79, "description": "Silver Toyota Camry entering the driveway"},
+    "expected_types": ["vehicle"],
+    "expected_rules": []
+  },
+  {
+    "id": "E20",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T18:10:00", "zone": "garage", "lat": 18.5206, "lon": 73.8569, "altitude_m": 15, "battery_pct": 24, "description": "Red SUV parked outside the garage"},
+    "expected_types": ["vehicle"],
+    "expected_rules": ["Drone safety"]
+  },
+  {
+    "id": "E21",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T22:15:00", "zone": "garden", "lat": 18.5203, "lon": 73.8565, "altitude_m": 14, "battery_pct": 72, "description": "A deer standing in the garden"},
+    "expected_types": ["animal"],
+    "expected_rules": []
+  },
+  {
+    "id": "E22",
+    "split": "unseen",
+    "frame": {"ts": "2026-12-03T23:50:00", "zone": "main gate", "lat": 18.5201, "lon": 73.8564, "altitude_m": 15, "battery_pct": 71, "description": "Nobody present at the main gate"},
+    "expected_types": [],
+    "expected_rules": []
+  }
+]

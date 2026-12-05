@@ -1,0 +1,22 @@
+{
+  "mode_a_keyword_plus_rules": {
+    "status": "completed",
+    "cases": 22,
+    "missed_types": 0,
+    "false_types": 0,
+    "missed_alerts": 0,
+    "false_alarms": 0,
+    "avg_latency_ms": 19.52,
+    "sources": {
+      "fallback": 22
+    }
+  },
+  "mode_b_llm_plus_rules": {
+    "status": "skipped (GROQ_API_KEY not configured)",
+    "cases": 22
+  },
+  "mode_c_llm_direct": {
+    "status": "skipped (GROQ_API_KEY not configured)",
+    "cases": 22
+  }
+}

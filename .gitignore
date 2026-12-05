@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite
+*.sqlite3
+
+# Streamlit & IDE
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
